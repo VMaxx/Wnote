@@ -1,0 +1,2 @@
+Line one (CRLF)
+No line break at the end

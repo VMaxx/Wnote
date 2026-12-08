@@ -1,0 +1,3 @@
+First break is CRThis line ends with CRLF
+This line ends with lone LF
+Last CR line

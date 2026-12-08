@@ -1,0 +1,1 @@
+Line one (CR file)Line two	Tabbed line threeLast line

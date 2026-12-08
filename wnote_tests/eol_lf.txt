@@ -1,0 +1,4 @@
+Line one (LF file)
+Line two
+	Tabbed line three
+Last line

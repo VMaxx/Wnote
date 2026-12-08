@@ -1,0 +1,4 @@
+Line one (CRLF file)
+Line two
+	Tabbed line three
+Last line

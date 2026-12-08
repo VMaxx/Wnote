@@ -1,0 +1,3 @@
+First break is LF
+This line has a stray CRin the middle
+Last LF line
