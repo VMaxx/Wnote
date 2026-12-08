@@ -1,5 +1,6 @@
 # Wnote
 Windows Notepad work-alike for AmigaOS 3.1+ (Kickstart V39)
+
 Claude generated
 
 # Features
